@@ -1,0 +1,25 @@
+spring:
+  config:
+    activate:
+      on-profile: local
+
+  datasource:
+    url: 
+    username: 
+    password: 
+
+  data:
+    redis:
+      host: 
+      port: 6379
+      password: 
+      database: 0
+
+  ai:
+    openai:
+      # OpenAI compatible endpoint
+      base-url: 
+      api-key: 
+      chat:
+        options:
+          model: gpt-5.2-medium
